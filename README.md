@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Mathieu!
-I am a PhD student in computer science at Concordia University.
+I am a research associate in the [BRIGHT lab](https://bright-psy.org/) at CHU Sainte-Justine.
 
-My research interests include approximate computing, numerical stability, neuroinformatics, and open science. Currently, I am focused on accelerating 3D MRI registration algorithms through the use of mixed-precision techniques.
+My research interests are in neuroinformatics methods and infrastructure development. My current research focuses on pediatric brain MRI segmentation and brain encoding models to assist neurosurgery planning.
 
-I am currently a developer for [Nipoppy](https://github.com/nipoppy/nipoppy) and [Boutiques](https://github.com/boutiques/boutiques/).
+I am also a maintainer of [Nipoppy](https://github.com/nipoppy/nipoppy).
